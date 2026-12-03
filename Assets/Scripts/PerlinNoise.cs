@@ -4,7 +4,7 @@ public class PerlinNoise : MonoBehaviour
 {
     public int width = 256;
     public int height = 256;
-    public float scale = 20;
+    public float scale = 10;
 
     public Terrain terrain;
     public float heightMultiplier = 10;
