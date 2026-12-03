@@ -165,6 +165,7 @@ public class TextBoxMovement : MonoBehaviour
        while (_rb.position != targetPosition)
         {
             _rb.position = Vector3.MoveTowards(_rb.position, targetPosition, _walkSpeed * Time.fixedDeltaTime);
+            targetPosition.y = _rb.position.y;
             if (Vector3.Distance(_rb.position, targetPosition) < 0.1f)
             {
                 _rb.position = targetPosition;
